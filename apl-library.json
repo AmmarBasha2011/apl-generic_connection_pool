@@ -1,20 +1,20 @@
 {
-  "name": "generic_connection_pool",
-  "package": "generic-connection-pool",
-  "version": "1.0.0",
-  "title": "مكتبة generic_connection_pool — مكتبة generic_connection_pool للغة APL للغة APL",
-  "description": "مكتبة generic_connection_pool للغة APL. كلمات عربية للغة APL تلف حزمة generic_connection_pool.",
-  "entry": "generic_connection_pool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "generic-connection-pool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "generic_connection_pool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-generic_connection_pool"
+ "name": "generic_connection_pool",
+ "package": "generic-connection-pool",
+ "version": "1.0.0",
+ "title": "مكتبة generic_connection_pool للغة APL",
+ "description": "مكتبة generic_connection_pool للغة APL. كلمات عربية للغة APL تلف حزمة generic_connection_pool.",
+ "entry": "generic_connection_pool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "generic-connection-pool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "generic_connection_pool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-generic_connection_pool"
 }
