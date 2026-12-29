@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة generic_connection_pool للغة APL
 
 مكتبة generic_connection_pool للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `generic_connection_pool`.
